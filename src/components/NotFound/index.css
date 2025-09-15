@@ -1,0 +1,32 @@
+.dark {
+  background-color: black;
+  color: white;
+}
+.light {
+  background-color: white;
+  color: black;
+}
+.not-found-image {
+  height: 30vh;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Roboto;
+}
+.not-found-title {
+  font-size: 25px;
+}
+.not-found-para {
+  font-size: 16px;
+}
+.body-container{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
